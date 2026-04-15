@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Talento Humano - CESDE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <button data-view="inicio">Inicio</button>
+    <button data-view="empleado">Empleados</button>
+    <button data-view="cargo">Cargos</button>
+    <button data-view="nomina">Nómina</button>
+    <button data-view="pago">Pagos</button>
+    <button data-view="concepto">Conceptos</button>
+    <button data-view="deduccion">Deducciones</button>
+    <button data-view="bonificacion">Bonificaciones</button>
+</nav>
+
+<main>
+
+<!-- ===== INICIO ===== -->
+<div id="inicio" class="vista activa">
+    <h1>¡Bienvenido a Talento Humano!</h1>
+    <p>Sistema de gestión de nómina - CESDE</p>
+
+    <div class="banner">
+        <div>
+            <strong>Total empleados:</strong>
+            <div id="countEmpleados">0</div>
+        </div>
+        <div>
+            <strong>Nóminas generadas:</strong>
+            <div id="countNominas">0</div>
+        </div>
+        <div>
+            <strong>Pagos realizados:</strong>
+            <div id="countPagos">0</div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== EMPLEADOS ===== -->
+<div id="empleado" class="vista">
+    <h2>Gestión de Empleados</h2>
+    <div class="card">
+        <input id="empleadoNombre" placeholder="Nombre">
+        <input id="empleadoDocumento" placeholder="Documento">
+        <input id="empleadoSalario" placeholder="Salario">
+        <select id="empleadoCargo"></select>
+        <button id="guardarEmpleado">Guardar empleado</button>
+        <p id="mensajeEmpleado" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaEmpleados" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Documento</th>
+                    <th>Salario</th>
+                    <th>Cargo</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ===== CARGOS ===== -->
+<div id="cargo" class="vista">
+    <h2>Gestión de Cargos</h2>
+    <div class="card">
+        <input id="cargoNombre" placeholder="Nombre del cargo">
+        <input id="cargoSalario" placeholder="Salario base">
+        <button id="guardarCargo">Guardar cargo</button>
+        <p id="mensajeCargo" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaCargos" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Salario base</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ===== NÓMINA ===== -->
+<div id="nomina" class="vista">
+    <h2>Gestión de Nómina</h2>
+    <div class="card">
+        <select id="nominaEmpleado"></select>
+        <input id="nominaPeriodo" placeholder="Periodo">
+        <button id="guardarNomina">Generar nómina</button>
+        <p id="mensajeNomina" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaNominas" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Empleado</th>
+                    <th>Documento</th>
+                    <th>Periodo</th>
+                    <th>Salario base</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ===== PAGOS ===== -->
+<div id="pago" class="vista">
+    <h2>Pagos</h2>
+    <div class="card">
+        <select id="pagoNomina"></select>
+        <input id="pagoMonto" placeholder="Monto">
+        <input id="pagoFecha" type="date">
+        <button id="guardarPago">Registrar pago</button>
+        <p id="mensajePago" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaPagos" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Empleado</th>
+                    <th>Periodo</th>
+                    <th>Monto</th>
+                    <th>Fecha</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ===== CONCEPTOS ===== -->
+<div id="concepto" class="vista">
+    <h2>Conceptos de Pago</h2>
+    <div class="card">
+        <select id="conceptoEmpleado"></select>
+        <input id="conceptoNombre" placeholder="Nombre del concepto">
+        <input id="conceptoValor" placeholder="Valor">
+        <button id="guardarConcepto">Guardar concepto</button>
+        <p id="mensajeConcepto" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaConceptos" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Empleado</th>
+                    <th>Concepto</th>
+                    <th>Valor</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ===== DEDUCCIONES ===== -->
+<div id="deduccion" class="vista">
+    <h2>Deducciones</h2>
+    <div class="card">
+        <select id="deduccionEmpleado"></select>
+        <input id="deduccionNombre" placeholder="Tipo deducción">
+        <input id="deduccionValor" placeholder="Valor">
+        <button id="guardarDeduccion">Guardar deducción</button>
+        <p id="mensajeDeduccion" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaDeducciones" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Empleado</th>
+                    <th>Deducción</th>
+                    <th>Valor</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<!-- ===== BONIFICACIONES ===== -->
+<div id="bonificacion" class="vista">
+    <h2>Bonificaciones</h2>
+    <div class="card">
+        <select id="bonificacionEmpleado"></select>
+        <input id="bonificacionNombre" placeholder="Tipo bonificación">
+        <input id="bonificacionValor" placeholder="Valor">
+        <button id="guardarBonificacion">Guardar bonificación</button>
+        <p id="mensajeBonificacion" class="mensaje"></p>
+    </div>
+
+    <div class="table-responsive">
+        <table id="tablaBonificaciones" border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Empleado</th>
+                    <th>Bonificación</th>
+                    <th>Valor</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="Js/app.js" defer></script>
+
+</main>
+
+<footer>
+    <p>Proyecto Talento Humano - CESDE © 2026</p>
+</footer>
+
+</body>
+
+</html>

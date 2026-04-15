@@ -1,0 +1,301 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0" version="29.6.4">
+  <diagram name="Página-1" id="3jEayD_PWs5IDD3BgpmT">
+    <mxGraphModel dx="978" dy="538" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;" value="inicio" vertex="1">
+          <mxGeometry height="350" width="800" x="70" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-9" parent="Z-r9NUUbJl66jLQrRTGq-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-10" parent="Z-r9NUUbJl66jLQrRTGq-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-11" parent="Z-r9NUUbJl66jLQrRTGq-1" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font style=&quot;color: light-dark(rgb(216, 0, 115), rgb(188, 26, 113));&quot;&gt;! Bienvenido a Talento Humano ¡&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Sistema de gestión de nómina - CESDE&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="TOTAL EMPLEADOS = 0&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;NOMINA = 0&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;PASGOS REALIZADOS = 0" vertex="1">
+          <mxGeometry height="50" width="590" x="160" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-15" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="Empleados&amp;nbsp;" vertex="1">
+          <mxGeometry height="350" width="800" x="70" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-16" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-17" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-18" parent="Z-r9NUUbJl66jLQrRTGq-15" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Gestión de Empleados&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-19" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;nombre&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-21" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeWidth=1;strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Salario&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-20" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;documento&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-22" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;guardar empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="130" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-24" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;nombre&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-23" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;documento&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-27" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;salario&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-25" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Cargo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="420" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-26" parent="Z-r9NUUbJl66jLQrRTGq-15" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="550" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-28" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="Cargos" vertex="1">
+          <mxGeometry height="350" width="800" x="940" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-29" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-30" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-31" parent="Z-r9NUUbJl66jLQrRTGq-28" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Gestión de Cargos&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-32" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;nombre&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-34" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;documento&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-35" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;guardar empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-36" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;nombre&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-38" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;salario&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-40" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-54" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Auxuliar&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-56" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Analista&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="30" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-55" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Gerente&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="30" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-59" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;1&#39;500.000&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-60" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;2&#39;500.00&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="290" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-61" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;4&#39;500.000&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="290" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-62" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;editar&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="550" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-63" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;editar&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="550" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-64" parent="Z-r9NUUbJl66jLQrRTGq-28" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;editar&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="130" x="550" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-65" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="Nomina&amp;nbsp;" vertex="1">
+          <mxGeometry height="350" width="800" x="940" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-66" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-67" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-68" parent="Z-r9NUUbJl66jLQrRTGq-65" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Gestión de Nomina&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-69" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;seleccionar Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-70" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;periodo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-71" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="generar nomina" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-72" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-73" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Periodo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-74" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="550" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-84" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Documento&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="160" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-85" parent="Z-r9NUUbJl66jLQrRTGq-65" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;salario base&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="420" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-86" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="pagos" vertex="1">
+          <mxGeometry height="350" width="800" x="1790" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-87" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-88" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-89" parent="Z-r9NUUbJl66jLQrRTGq-86" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Gestión de Nomina&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-90" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;seleccionar Nomina&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-91" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;monto&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-92" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="registrar pago&amp;nbsp;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-93" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-94" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Monto&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-95" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="550" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-96" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Periodo&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="160" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-97" parent="Z-r9NUUbJl66jLQrRTGq-86" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Fecha&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="420" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-98" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="conceptos" vertex="1">
+          <mxGeometry height="350" width="800" x="1790" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-99" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-100" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-101" parent="Z-r9NUUbJl66jLQrRTGq-98" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Concepto de pagos&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-102" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;seleccionar Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-103" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Nombre del concepto&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-104" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="guardar concepto" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-105" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-106" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Valor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-107" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="420" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-108" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Concepto&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-122" parent="Z-r9NUUbJl66jLQrRTGq-98" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;valor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-124" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="Deducciones" vertex="1">
+          <mxGeometry height="350" width="800" x="2650" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-125" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-126" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-127" parent="Z-r9NUUbJl66jLQrRTGq-124" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Deducciones&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-128" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;seleccionar Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-129" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;tipo deduccion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-130" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="guardar deduccion" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-131" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-132" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Valor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-133" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="420" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-134" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;deduccion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-135" parent="Z-r9NUUbJl66jLQrRTGq-124" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;valor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-136" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillStyle=solid;opacity=0;" value="Bonificacion" vertex="1">
+          <mxGeometry height="350" width="800" x="2650" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-137" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;h3&gt;&lt;font color=&quot;#ba0000&quot;&gt;Inicio&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Empleados&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Cargos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Nomina&amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp;Pagos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Conceptos&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;Deducciones&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Bonificacion&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-138" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#D80073,#BC1A71);fillStyle=solid;strokeColor=#A50040;fontColor=#ffffff;gradientColor=none;" value="&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(255, 255, 255));&quot;&gt;Proyecto Talento Humano - CESDE 2026&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="800" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-139" parent="Z-r9NUUbJl66jLQrRTGq-136" style="whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);align=left;" value="&lt;h2&gt;&lt;font color=&quot;#bc1a71&quot;&gt;Bonificacion&amp;nbsp;&lt;/font&gt;&lt;/h2&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="800" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-140" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;seleccionar Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-141" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;tipo de bonicacion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-142" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#D80073,#BC1A71);" value="guardar bonificacion" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-143" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Empleado&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-144" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;Valor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="290" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-145" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;acciones&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="420" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-146" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;bonificacion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Z-r9NUUbJl66jLQrRTGq-147" parent="Z-r9NUUbJl66jLQrRTGq-136" style="rounded=0;whiteSpace=wrap;html=1;fillStyle=solid;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;valor&lt;/font&gt;" vertex="1">
+          <mxGeometry height="15" width="130" x="30" y="182.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
